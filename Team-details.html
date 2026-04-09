@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>team-details</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+  <link href="imagehover/css/imagehover.min.css" rel="stylesheet" media="all">
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+  <link rel="stylesheet"type="text/css"href="fontawesome/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>   
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">   
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+</head>
+<body>
+
+<!-- header-area -->
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+
+<div class="row mt-3  m-0">
+  <div class="col-sm-12 col-md-12 col-lg-12 animate fadeInRight p-0">
+        <img src="images/34.jpeg"class="img-fluid">
+  </div>
+  <div class=" row header2 bg-wall2 animate fadeInRight m-0">     
+      <div class="col-sm-6 col-md-6 col-lg-5 ms-4">
+        <img src="images/logo3.png "class=""width="25%"height="auto">     
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-6 mt-4 ms-5">
+        <div class="topnav" id="myTopnav">
+            <a href="Home.html" class="text-decoration-none">Home</a>
+            <a href="About-us.html"class="text-decoration-none">About</a>
+            <a href="#.html"class="text-decoration-none dropdown dropdown-toggle"data-bs-toggle="dropdown">Team</a>
+                <ul class="dropdown-menu text-dark">
+                    <li><a class="dropdown-item text-dark" href="Our-team.html">Our Team</a></li>
+                    <li><a class="dropdown-item text-dark" href="Team-details.html">Team Details</a></li>
+                </ul>
+            <a href="#Portfolio"class="text-decoration-none">Properties</a>
+            <a href="#Pages"class="text-decoration-none dropdown dropdown-toggle"data-bs-toggle="dropdown">Blog</a>
+                <ul class="dropdown-menu text-dark">
+                    <li><a class="dropdown-item text-dark" href="#">Link 1</a></li>
+                    <li><a class="dropdown-item text-dark" href="#">Link 2</a></li>
+                    <li><a class="dropdown-item text-dark" href="#">Link 3</a></li>
+                </ul>                    
+            <a href="#Contact"class="text-decoration-none">Contact</a>
+            <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+            <i class="fa-solid fa-magnifying-glass text-white mt-3 ms-4"></i>
+            <i class="fa fa-shopping-bag text-white mt-3"></i>
+            <i class="fa-solid fa-user text-white mt-3"></i>
+        </div>
+      </div>     
+    <div class="row page-info">
+      <div class="col-sm-6 col-md-6 col-lg-6">
+           <a href="Team-details.html" class="text-decoration-none fw-bold text-white fs-5 ms-4">Team Details</a>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-6 text-end">
+           <a href="home.html" class="text-decoration-none fw-bold sky-colour fs-5">Home</a>
+           <a href="Team-details.html" class="text-decoration-none fw-bold text-white text-right fs-5 me-3"> &gt;&gt; Team Details</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  const navEl = document.querySelector('.navbar');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY >= 56) {
+      navEl.classList.add('navbar-scrolled');
+    } else if (window.scrollY < 56) {
+      navEl.classList.remove('navbar-scrolled')
+    }
+  });
+</script>
+
+<!-- close-header-area -->
+
+<!-- team-area -->
+
+<div class="profile-details-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+                <div class="profile-section">
+                    <div class="profile-img">
+                        <img src="images/49.jpeg">           
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6">
+                <div class="profile-content">
+                    <div class="profile-info">
+                        <dl class="text-secondary">
+                          <dt class="fs-5 sky-colour">Eco Builders</dt>
+                          <dt class="fw-medium fs-3 mt-2">Andren Willium</dt>
+                          <dd class="mt-2">Call: <a href="#"class="text-decoration-none">+91 6255726579</a></dd>
+                          <dd class="">9 Properties</dd>
+                        </dl>
+                    </div>
+                    <div class="team-progress-info">
+                        <p class="fs-3 text-dark fw-medium">About Me Now <span class="arrow">&#8594;</span></p>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt labore et dolore magna aliqua. Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia.</p>
+                        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+                        <div class="team-details-icon-area">
+                            <div class="flip-content me-3">
+                                <div class="flip-icon"> 
+                                    <a href="#"><i class="fab fa-facebook-f fs-3"></i></a>                                           
+                                </div>
+                            </div>
+                            <div class="flip-content me-3">
+                                <div class="flip-icon">
+                                    <a href="#"><i class="fab fa-instagram fs-3"></i></a>
+                                </div>
+                            </div>
+                            <div class="flip-content me-3">
+                                <div class="flip-icon">
+                                    <a href="#"><i class="fab fa-linkedin fs-3"></i></a>                                      
+                                </div>
+                            </div>
+                            <div class="flip-content me-3">
+                                <div class="flip-icon">
+                                    <a href="#"><i class="fab fa-twitter fs-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="my-skills-area">
+                            <h3 align="start">My Skills</h3>
+                            <p style="text-align: start; color: #666;">
+                                Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia
+                                consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+                            </p>
+                            <div class="d-flex justify-content-end">
+                                 <button class="btn btn-primary" onclick="startLoading('dynamic-bar-1')">View Sales</button>
+                            </div>
+                            <div class="mb-3">
+                                 <label class="form-label">Sale Property</label>
+                                <div class="progress" role="progressbar">
+                                     <div id="dynamic-bar-1" class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 0%">0%</div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-end">
+                                 <button class="btn btn-primary" onclick="startLoading('dynamic-bar-2')">View Buy</button>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Buy Property</label>
+                                <div class="progress" role="progressbar">
+                                    <div id="dynamic-bar-2" class="progress-bar progress-bar-striped progress-bar-animated bg-success" style="width: 0%">0%</div>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-end">
+                                 <button class="btn btn-primary" onclick="startLoading('dynamic-bar-3')">View Rent</button>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Rent Property</label>
+                                <div class="progress" role="progressbar">
+                                    <div id="dynamic-bar-3" class="progress-bar progress-bar-striped progress-bar-animated bg-warning" style="width: 0%">0%</div>
+                                </div>
+                            </div>
+                            <h4 align="">Contact With Us Now</h4>
+                                <div class="team-contact">
+                                    <textarea name="team-contact-message" id="teamContactMessage" placeholder="Write Your Message"></textarea>
+                                    <div class="input-group">
+                                        <div class="input-single">
+                                           <input type="tel" name="team-author-name" id="teamAuthorName" placeholder="Name">
+                                        </div>
+                                        <div class="input-single-email">
+                                           <input type="email" name="team-author-email" id="teamAuthorEmail" placeholder="Email">
+                                        </div>
+                                    </div>
+                                    <div class="input-group-checkbox">
+                                        <input type="checkbox" name="save-info" id="saveInfo">
+                                        <label for="saveInfo"> Save my name, email, and website in this browser for
+                                        the next time I comment.</label>
+                                    </div>
+                                    <div class="cta">
+                                        <button type="button" class="btn btn-primary">Send Message</button>
+                                    </div>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script>
+ function startLoading(id) {
+ const bar = document.getElementById(id);
+ let width = 0;
+ const targetWidth = parseInt(bar.style.width.replace('%', '')) || 80;
+ const interval = setInterval(() => {
+ if (width >= targetWidth) {
+ clearInterval(interval);
+ } else {
+ width++;
+ bar.style.width = width + '%';
+ bar.innerHTML = width + '%';
+ }
+ }, 50); // Speed of the growth
+ }
+</script>
+
+<script>
+$(document).ready(function() {
+ $('.icon-wrapper').addClass('flip');
+});
+</script>
+
+<!-- close-team-area -->
+
+<!--  -->
+
+<div class="row m-0 mt-5 justify-content-center"id="mixedSlider2">
+  <div class="col-sm-11 col-md-11 col-lg-11">
+     <ul class="list-inline mt-5  MS-content">
+        <li class="list-inline-item item">
+          <img src="images/10.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/9.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/8.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/7.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/6.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-3 item">
+          <img src="images/5.png"class="img-fluid">
+        </li>
+     </ul>
+     <div class="MS-controls">
+        <button class="MS-left"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
+        <button class="MS-right"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script> 
+<script src="js/multislider.js"></script>
+<script>
+$('#basicSlider').multislider({
+            continuous: true,
+            duration: 2000
+        });
+        $('#mixedSlider2').multislider({
+            duration: 750,
+            interval: 3000
+        });
+</script>
+
+<!--  -->
+
+
+<div class="row m-0 text-white bg-dark justify-content-center mt-5">
+  <!-- Logo Section -->
+  <div class="col-sm-12 col-md-11 col-lg-11 mt-4 mb-5">
+    <div class="row">
+        <div class="col-sm-6 col-md-6 col-lg-3 ">
+        <div class="last-logo-grid"> 
+        <img src="images/logo3.png " class="" width="40%" height="auto">
+        </div>                                      
+          <p class="">Lorem ipsum dolor amet consectetur adi piscing elit sed eiusm tempor in cididunt ut labore dolore magna aliqua enim ad minim venitam.</p>
+          <p>Quis nostrud exercita laboris nisi ut aliquip commodo.</p>
+        </div>
+        <!-- Services Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold ms-5">Services</p>
+            <ul class="list-unstyled ms-5">
+                <li class=""><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> About</a></li>                                                     
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Team</a></li>  
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Properties</a></li>                                                         
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Blog</a></li> 
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Contact</a></li>                                                       
+            </ul>
+        </div>
+        <!-- Top News Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold">Top News</p>
+              <div class="row">
+                <div class="col-sm-4 col-md-4 col-lg-3 mt-1">
+                  <img src="images/20.jpg" class="img-fluid">
+                </div>
+                <div class="col-sm-8 col-md-8 col-lg-9">
+                  <dl>
+                    <dt class="">The Added Value<br> Social Worker</dt>
+                    <dd class="">Aug 25, 2024</dd>
+                  </dl>
+                </div>
+                <div class="col-sm-4 col-md-4 col-lg-3 mt-1">
+                  <img src="images/21.jpg" class="img-fluid">
+                </div>
+                <div class="col-sm-8 col-md-8 col-lg-9">
+                  <dl>
+                    <dt class="">The Added Value<br> Social Worker</dt>
+                    <dd class="">Aug 25, 2024</dd>
+                  </dl>
+                </div>
+              </div>
+        </div>
+        <!-- Contact Now Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold">Contact Now</p>
+            <p><i class="fas fa-map-marker-alt me-1"></i> 29 Faridabad Haryana India</p>
+            <p><i class="fas fa-phone-alt me-1"></i> +91 7252907673</p>
+            <p><i class="fas fa-envelope me-1"></i> info@example.com</p>
+        </div>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

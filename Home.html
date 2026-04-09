@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TerraTrust Real Estate home</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link href="imagehover/css/imagehover.min.css" rel="stylesheet" media="all">
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="fontawesome/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>   
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+
+
+</head>
+<body>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+<div class="row justify-content-center m-0"id="mixedSlider">  
+    <div class="col-sm-12 col-md-12 col-lg-12 MS-content p-0">
+      <div class="item p-0">
+          <img src="images/1.jpg" class="p-0 img-fluid"width="100%">   
+      </div>
+      <div class="item p-0">
+          <img src="images/27.jpg" class="p-0 img-fluid"width="100%">       
+      </div>  
+    </div>
+    <div class="MS-controls">
+        <button class="MS-left"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
+        <button class="MS-right"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script> 
+<script src="js/multislider.js"></script>
+<script>
+$('#basicSlider').multislider({
+            continuous: true,
+            duration: 2000
+        });
+        $('#mixedSlider').multislider({
+            duration: 750,
+            interval: 3000
+        });
+</script>
+
+
+<div class="row mt-3  m-0"id="home">
+  <div class=" row header2 animate fadeInRight">     
+      <div class="col-sm-6 col-md-6 col-lg-5 ms-4">
+        <img src="images/logo3.png "class=""width="25%"height="auto">     
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-6 mt-4 ms-5">
+        <div class="topnav" id="myTopnav">
+            <a href="Home.html" class="text-decoration-none">Home</a>
+            <a href="About-us.html"class="text-decoration-none">About</a>
+            <a href="#.html"class="text-decoration-none dropdown dropdown-toggle"data-bs-toggle="dropdown">Team</a>
+                <ul class="dropdown-menu text-dark">
+                    <li><a class="dropdown-item text-dark" href="Our-team.html">Our Team</a></li>
+                    <li><a class="dropdown-item text-dark" href="Team-details.html">Team Details</a></li>
+                </ul>
+            <a href="#Portfolio"class="text-decoration-none">Properties</a>
+            <a href="#Pages"class="text-decoration-none dropdown dropdown-toggle"data-bs-toggle="dropdown">Blog</a>
+                <ul class="dropdown-menu text-dark">
+                    <li><a class="dropdown-item text-dark" href="#">Link 1</a></li>
+                    <li><a class="dropdown-item text-dark" href="#">Link 2</a></li>
+                    <li><a class="dropdown-item text-dark" href="#">Link 3</a></li>
+                </ul>                    
+            <a href="#Contact"class="text-decoration-none">Contact</a>
+            <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+            <i class="fa-solid fa-magnifying-glass text-white mt-3 ms-4"></i>
+            <i class="fa fa-shopping-bag text-white mt-3"></i>
+            <i class="fa-solid fa-user text-white mt-3"></i>
+        </div>
+      </div>     
+  </div>
+  <div class="col-sm-12 col-md-10 col-lg-6 agency-s bg-wall animate fadeInRight">
+        <p class="text-white text-start animate fadeInDown two bottom-0 font-23 font-15">Real Estate Agancy</p>
+        <p class="text-white fw-bold mt-3 text-start animate fadeInDown three bottom-0 font-45 font-32 font-18">Search and Find<br>Your Luxury House</p>
+        <p class="text-white text-start animate fadeInDown four bottom-0 font-23 font-17 font-15">With a robust selection of popular properties on hand,as well as leading properties from real estate experts.</p>
+        <button type="button"class=" btn btn-lg p-2 text-white bg-primary  animate fadeInDown five m-top-15 m-top-5">Our Service</button>
+        <button type="button"class=" btn btn-lg p-2 hover btn-outline-light ms-4 animate fadeInDown five m-top-15 m-top-5">Learn More</button>
+    </div>
+</div>
+
+
+
+<div class="row bg-light m-0 justify-content-center">
+  <div class="col-sm-12 col-md-12 col-lg-11 mt-5">
+    <div class="row">
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="city">Country</label>
+        <select class="custom-select-box" id="city">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">Search by Proprty</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">Search by Address</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">Location</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">City</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-lg-3 col-md-6 col-sm-12">
+          <div class="range-slider-one clearfix">
+              <label>Area</label>
+              <div id="area-range" class="area-range-slider"></div>
+              <div class="input">
+                 <input type="text" id="area-amount" class="property-amount" name="field-name" readonly><span>m<sup>2</sup></span>
+              </div>
+              
+          </div>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">Min Beds</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">Min Price</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-lg-3 col-md-6 col-sm-12">
+          <div class="range-slider-one clearfix">
+              <label>Price Filter</label>
+              <div id="price-range" class="price-range-slider"></div>
+              <div class="input">
+                  <input type="text" id="price-amount" class="price-amount" name="field-name" readonly>
+                  <span>US Doller</span>
+              </div>
+          </div>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">Property Status</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-sm-12 col-md-6 col-lg-3">
+        <label for="location">Min Baths</label>
+        <select class="custom-select-box" id="location">
+          <option>Any</option>
+          <option>New York</option>
+          <option>Los Angeles</option>
+          <option>Chicago</option>
+          <option>Houston</option>
+        </select>
+      </div>
+      <div class="form-group col-lg-3 col-md-6 col-sm-12">
+         <button type="submit" class="theme-btn btn-style-two">Search</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+<script src="js/multislider.js"></script>
+  <script>
+    $(document).ready(function() {
+      $("#area-range").slider({
+        range: true,
+        min: 0,
+        max: 1000,
+        values: [100, 800],
+        slide: function(event, ui) {
+          $("#area-amount").val(ui.values[0] + " - " + ui.values[1] + " m2");
+        }
+      });
+      $("#area-amount").val($("#area-range").slider("values", 0) + " - " + $("#area-range").slider("values", 1) + " m2");
+      $("#price-range").slider({
+        range: true,
+        min: 0,
+        max: 100000,
+        values: [1000, 80000],
+        slide: function(event, ui) {
+          $("#price-amount").val("$" + ui.values[0] + " - $" + ui.values[1]);
+        }
+      });
+      $("#price-amount").val("$" + $("#price-range").slider("values", 0) + " - $" + $("#price-range").slider("values", 1));
+    });
+  </script>
+
+<!--  -->
+
+<!-- RECENT-PROPERTIES-area -->
+
+<div class="row justify-content-center mt-5 img-video-grid m-0">
+    <div class="col-sm-11 col-md-11 col-lg-11">
+      <div class="row">
+        <div class="col-sm-12 col-md-12 col-lg-5">
+            <dl class=" header-animation">
+                <dd class="sky-colour fs-3">Find Your House In Your City</dd>
+                <dt class="text-secondary fs-1">RECENT PROPERTIES</dt>
+                <dd class="text-secondary mt-4">Over 39,000 people work for us in more than 70 countries all over the This breadth of global coverage, combined with specialist services</dd>
+            </dl>
+            <div class="row mt-5 p-3 border-A animate fadeInLeft two">
+                <div class="col-sm-3 col-md-2 col-lg-2">
+                    <img src="images/mansion.png"class="img-fluid mt-3"width="100%"height="auto">
+                </div>
+                <div class="col-sm-9 col-md-10 col-lg-10">
+                  <dl>
+                    <dt class="fs-3 text-secondary">The Perfect Residency</dt>
+                    <dd class="text-secondary">Lorem ipsum dolor sit amet, tempor incididunt labore</dd>
+                  </dl>
+                </div>
+            </div>
+            <div class="row mt-5 p-3 border-A animate fadeInDown three">
+                <div class="col-sm-3 col-md-2 col-lg-2">
+                    <img src="images/modern-house.png"class="img-fluid mt-3"width="100%"height="auto">
+                </div>
+                <div class="col-sm-9 col-md-10 col-lg-10">
+                  <dl>
+                    <dt class="fs-3 text-secondary">Global Architect Experts</dt>
+                    <dd class="text-secondary">Lorem ipsum dolor sit amet, tempor incididunt labore</dd>
+                  </dl>
+                </div>
+            </div>
+        </div>
+        <div class=" col-sm-12 col-md-12 col-lg-7 md-pt-20">
+          <div class="image-container">
+            <div class="image-box A">
+              <img src="images/2.png" class="img-fluid">
+            </div>
+            <div class="image-box B">
+              <img src="images/3.png" class="img-fluid">
+            </div>
+            <div class="image-box C">
+              <img src="images/4.png" class="img-fluid"> 
+            </div>
+            <div class="video-btn-wrapper play-button">
+                <a href="#" target="_blank" title="video Player" class="open-video-popup text-decoration-none">
+                  <i class="fa-solid fa-play sky-colour"></i>
+                </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<!-- close-RECENT-PROPERTIES-area -->
+
+<!-- team-area -->
+
+<div class="row justify-content-center mt-5 m-0">
+  <div class="col-sm-11 col-md-12 col-lg-11">
+    <div class="row mt-4 ">
+      <dl class="header-animation">
+        <dd class="sky-colour fs-3">Touch Our Team</dd>
+        <dt class="text-secondary fs-1">Meet Our Agents</dt>
+      </dl>
+      <div class="col-sm-12 col-md-4 col-lg-4 mt-2">
+        <div class="border-B card-2">
+        <img src="images/4.jpg" class="img-fluid">
+          <div class="bg-dark p-3">
+            <dl class="text-white">
+              <dd class="sky-colour fs-3">EMark Street</dd>
+              <dt class="fs-4">Cathy Decosta</dt>
+              <dd class="fs-5">Call: +91 806255 6579</dd>
+              <dd class="fs-5">22 Properties</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-4 col-lg-4 mt-2">
+        <div class="border-B card-2">
+          <img src="images/2.jpg" class="img-fluid">
+          <div class="bg-dark p-3">
+            <dl class="text-white">
+              <dd class="sky-colour fs-3">Sweet Home</dd>
+              <dt class="fs-4">Polly Matzinger</dt>
+              <dd class="fs-5">Call: +91 9225625565</dd>
+              <dd class="fs-5">19 Properties</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-4 col-lg-4 mt-2">
+        <div class="border-B card-2">
+            <img src="images/3.jpg" class="img-fluid">
+            <div class="bg-dark p-3">
+              <dl class="text-white">
+                <dd class="sky-colour fs-3">Sunshine</dd>
+                <dt class="fs-4">Vikash Willium</dt>
+                <dd class="fs-5">Call: +91 7525625515</dd>
+                <dd class="fs-5">09 Properties</dd>
+              </dl>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- close-team-area -->
+
+<!--  -->
+<div class="row mt-5 justify-content-center m-0">
+  <div class=" col-sm-12 col-md-12 col-lg-11 m-0 mt-4">
+    <dl class="header-animation">
+      <dd class="sky-colour fs-2">Dream House In Your City</dd>
+      <dt class="text-secondary fs-1">Most Popular Places</dt>
+    </dl>
+    <div class="grid position-relative">
+        <div class="grid-item position-absolute width1 height1 animate fadeInRight three">
+          <img src="images/12.jpg"class="img-fluid">
+        </div>
+        <div class="grid-item right-30 top-0 position-absolute width1 height1 animate fadeInRight two">
+          <img src="images/8.jpg"class="img-fluid"width="100%">
+        </div>
+        <div class="grid-item right-1 top-0 position-absolute width2  height2 animate fadeInRight">
+          <img src="images/28.jpeg"class="img-fluid">
+        </div>
+        <div class="grid-item position-absolute top-300 height1 width3 animate fadeInDown four">
+          <img src="images/9.jpg"class="img-fluid">
+        </div>
+        <div class="grid-item position-absolute top-600 height1 width2  animate fadeInDown five">
+          <img src="images/30.jpeg"class="img-fluid">
+        </div>
+        <div class="grid-item position-absolute top-600 height1 width3 right-1  animate fadeInLeft six">
+          <img src="images/29.jpeg"class="img-fluid">
+        </div> 
+        <button type="button"class="btn btn-lg btn-dark position-absolute top-935 left-45">Load More</button> 
+    </div>
+  </div>
+</div>
+
+<!--  -->
+
+<!--  -->
+
+<div class="row justify-content-center m-0 mt-5">
+   <div class="col-sm-12 col-md-12 col-lg-11">
+      <dl class="header-animation">
+        <dd class="sky-colour fs-2">All About Latest Willia</dd>
+        <dt class="text-secondary fs-1">Updates News & Stories</dt>
+      </dl>
+      <div class="row">
+        <div class="col-sm-4 col-md-4 col-lg-4 animate fadeInRight three">
+          <img src="images/14.jpg"class="img-fluid">
+        </div>
+        <div class="col-sm-4 col-md-4 col-lg-4  animate fadeInRight two">
+          <img src="images/13.jpg"class="img-fluid">
+        </div>
+        <div class="col-sm-4 col-md-4 col-lg-4  animate fadeInRight ">
+          <img src="images/11.jpg"class="img-fluid">
+        </div>
+      </div>
+   </div>
+</div>
+
+<!--  -->
+
+<!--  -->
+
+<div class="row m-0 mt-5 justify-content-center"id="mixedSlider2">
+  <div class="col-sm-11 col-md-11 col-lg-11">
+     <p class="fs-3 fw-bold header-animation">We are Working as<mark class="sky-colour bg-white"> Partners</mark> with<br> Following Prestigious Companies.</p>
+     <ul class="list-inline mt-5  MS-content">
+        <li class="list-inline-item item">
+          <img src="images/10.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/9.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/8.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/7.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/6.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-3 item">
+          <img src="images/5.png"class="img-fluid">
+        </li>
+     </ul>
+     <div class="MS-controls">
+        <button class="MS-left"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
+        <button class="MS-right"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</div>
+
+
+<script>
+$('#basicSlider').multislider({
+            continuous: true,
+            duration: 2000
+        });
+        $('#mixedSlider2').multislider({
+            duration: 750,
+            interval: 3000
+        });
+</script>
+
+<!--  -->
+
+<!--  -->
+
+<div class="row m-0 justify-content-center mt-5">
+    <div class="col-sm-12 col-md-11 col-lg-11">
+        <div class="row">
+          <dl class="header-animation">
+             <dd class="sky-colour fs-2">Our expert will help you</dd>
+             <dt class="text-secondary fs-1">make the renovation</dt>
+          </dl>
+            <div class="col-sm-12 col-md-12 col-lg-4 mt-4">
+                <div class="row animate fadeInLeft two">
+                    <div class="col-sm-2 col-md-2 col-lg-2 mt-2">
+                        <img src="images/search.png"class="img-fluid md-icon-70"width="100%"height="auto">
+                    </div>
+                    <div class="col-sm-8 col-md-8 col-lg-10">
+                        <dl>
+                          <dd class="fs-3 fw-medium">Find real estate</dd>
+                          <dd class="text-secondary">Sumo petentium ut per, at his wisim utinam adipiscing. Est ei graeco quodsuavitate vix.</dd>
+                        </dl>
+                    </div>
+                </div>
+                <div class="row  animate fadeInLeft three">
+                    <div class="col-sm-2 col-md-2 col-lg-2 mt-2">
+                        <img src="images/agreement.png"class="img-fluid  md-icon-70"width="100%"height="auto">
+                    </div>
+                    <div class="col-sm-8 col-md-8 col-lg-10">
+                        <dl>
+                          <dd class="fs-3 fw-medium">Meet relator</dd>
+                          <dd class="text-secondary">Sumo petentium ut per, at his wisim utinam adipiscing. Est ei graeco quodsuavitate vix.</dd>
+                        </dl>
+                    </div>
+                </div>
+                <div class="row  animate fadeInLeft four">
+                    <div class="col-sm-2 col-md-2 col-lg-2 mt-2">
+                        <img src="images/contract.png"class="img-fluid md-icon-70"width="100%"height="auto">
+                    </div>
+                    <div class="col-sm-8 col-md-8 col-lg-10">
+                        <dl>
+                          <dd class="fs-3 fw-medium">Documents</dd>
+                          <dd class="text-secondary">Sumo petentium ut per, at his wisim utinam adipiscing. Est ei graeco quodsuavitate vix.</dd>
+                        </dl>
+                    </div>
+                </div>
+                <div class="row  animate fadeInLeft five">
+                    <div class="col-sm-2 col-md-2 col-lg-2 mt-2">
+                        <img src="images/key.png"class="img-fluid md-icon-70"width="100%"height="auto">
+                    </div>
+                    <div class="col-sm-8 col-md-8 col-lg-10">
+                        <dl>
+                          <dd class="fs-3 fw-medium">Take the keys</dd>
+                          <dd class="text-secondary">Sumo petentium ut per, at his wisim utinam adipiscing. Est ei graeco quodsuavitate vix.</dd>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-12 col-md-12 col-lg-8 renovation-grid">
+              <div class="image-container">
+              <div class="renovation-box D card-2 animate fadeInRight three">  
+                <img src="images/16.jpg"class="img-fluid">
+              </div>
+              <div class="renovation-box E card-2 animate fadeInRight">
+                <img src="images/17.jpg"class="img-fluid">
+              </div>
+              <div class="renovation-box F card-2 animate fadeInDown two">
+                <img src="images/18.jpg"class="img-fluid">
+              </div>
+            </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  -->
+
+<div class="row mt-5 justify-content-center m-0">
+    <div class="col-sm-12 col-md-11 col-lg-11 mb-4  animated-text">
+      <dl class=" header-animation">
+        <dd class="sky-colour fs-2">Our Properties</dd>
+        <dt class="text-secondary fs-1">Our Featured Properties</dt>
+      </dl>
+        <div class="row g-4">
+            <!-- Property 1 -->
+            <div class="col-sm-6 col-md-6 col-lg-4 ">
+                <div class="card border-0 shadow-sm">
+                    <img src="images/13.jpg"height="200px">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="fas fa-bed"></i> 3 Bedroom</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathroom</span>
+                            <span><i class="fas fa-ruler-combined"></i> Sp Ft 750</span>
+                        </div>
+                        <p class="fs-3 fw-medium">Luxury Villa</p>
+                        <p class="text-muted"><i class="fas fa-map-marker-alt"></i> 29 Faridabad Haryana India</p>
+                        <div class="row">
+                          <div class="col-sm-4 col-md-3 col-lg-2 mt-1">
+                            <img src="images/26.jpg"class="img-fluid">
+                          </div>
+                          <div class="col-sm-8 col-md-8 col-lg-8">
+                            <dl>
+                              <dt class="">Arun Kumar</dt>
+                              <dd class="">East Agents</dd>
+                            </dl>
+                          </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Property 2 -->
+            <div class="col-sm-6 col-md-6 col-lg-4 ">
+                <div class="card border-0 shadow-sm">
+                    <img src="images/31.jpeg"height="200px">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="fas fa-bed"></i> 3 Bedroom</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathroom</span>
+                            <span><i class="fas fa-ruler-combined"></i> Sp Ft 750</span>
+                        </div>
+                        <p class="fs-3 fw-medium">Sky Pool Villa House</p>
+                        <p class="text-muted"><i class="fas fa-map-marker-alt"></i> 29 Faridabad Haryana India</p>
+                        <div class="row">
+                          <div class="col-sm-4 col-md-3 col-lg-2 mt-1">
+                            <img src="images/25.jpg"class="img-fluid">
+                          </div>
+                          <div class="col-sm-8 col-md-8 col-lg-8">
+                            <dl>
+                              <dt class="">Vikash</dt>
+                              <dd class="">East Agents</dd>
+                            </dl>
+                          </div>
+                        </div>   
+                    </div>
+                </div>
+            </div>
+            <!-- Property 3 -->
+            <div class="col-sm-6 col-md-6 col-lg-4 ">
+                <div class="card border-0 shadow-sm">
+                    <img src="images/13.jpg"height="200px">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="fas fa-bed"></i> 3 Bedroom</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathroom</span>
+                            <span><i class="fas fa-ruler-combined"></i> Sp Ft 750</span>
+                        </div>
+                        <p class="fs-3 fw-medium">The Most Luxurious</p>
+                        <p class="text-muted"><i class="fas fa-map-marker-alt"></i> 29 Faridabad Haryana India</p>
+                        <div class="row">
+                          <div class="col-sm-4 col-md-3 col-lg-2 mt-1">
+                            <img src="images/22.jpg"class="img-fluid">
+                          </div>
+                          <div class="col-sm-8 col-md-8 col-lg-8">
+                            <dl>
+                              <dt class="">Devendar Rawat</dt>
+                              <dd class="">East Agents</dd>
+                            </dl>
+                          </div>
+                        </div>    
+                    </div>
+                </div>
+            </div>
+            <!-- Property 4 -->
+            <div class="col-sm-6 col-md-6 col-lg-4 ">
+                <div class="card border-0 shadow-sm">
+                    <img src="images/33.jpeg"height="200px">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="fas fa-bed"></i> 3 Bedroom</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathroom</span>
+                            <span><i class="fas fa-ruler-combined"></i> Sp Ft 750</span>
+                        </div>
+                        <p class="fs-3 fw-medium">Luxury Apartment</p>
+                        <p class="text-muted"><i class="fas fa-map-marker-alt"></i> 29 Faridabad Haryana India</p>
+                        <div class="row">
+                          <div class="col-sm-4 col-md-3 col-lg-2 mt-1">
+                            <img src="images/23.jpg"class="img-fluid">
+                          </div>
+                          <div class="col-sm-8 col-md-8 col-lg-8">
+                            <dl>
+                              <dt class="">Mohit Rawat</dt>
+                              <dd class="">East Agents</dd>
+                            </dl>
+                          </div>
+                        </div>    
+                    </div>
+                </div>
+            </div>
+            <!-- Property 5 -->
+            <div class="col-sm-6 col-md-6 col-lg-4">
+                <div class="card border-0 shadow-sm">
+                    <img src="images/32.jpeg"height="200px">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="fas fa-bed"></i> 3 Bedroom</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathroom</span>
+                            <span><i class="fas fa-ruler-combined"></i> Sp Ft 750</span>
+                        </div>
+                        <p class="fs-3 fw-medium">House On The Clarita</p>
+                        <p class="text-muted"><i class="fas fa-map-marker-alt"></i> 29 Faridabad Haryana India</p>
+                        <div class="row">
+                          <div class="col-sm-4 col-md-3 col-lg-2 mt-1">
+                            <img src="images/22.jpg"class="img-fluid">
+                          </div>
+                          <div class="col-sm-8 col-md-8 col-lg-8">
+                            <dl>
+                              <dt class="">Ashu Athor</dt>
+                              <dd class="">East Agents</dd>
+                            </dl>
+                          </div>
+                        </div>  
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-6 col-lg-4 ">
+                <div class="card border-0 shadow-sm">
+                    <img src="images/19.jpg"height="200px">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="fas fa-bed"></i> 3 Bedroom</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathroom</span>
+                            <span><i class="fas fa-ruler-combined"></i> Sp Ft 750</span>
+                        </div>
+                        <p class="fs-3 fw-medium">Sky Pool Villa House</p>
+                        <p class="text-muted"><i class="fas fa-map-marker-alt"></i> 29 Faridabad Haryana India</p>
+                        <div class="row">
+                          <div class="col-sm-4 col-md-3 col-lg-2 mt-1">
+                            <img src="images/26.jpg"class="img-fluid">
+                          </div>
+                          <div class="col-sm-8 col-md-8 col-lg-8">
+                            <dl>
+                              <dt class="">Micky Athor</dt>
+                              <dd class="">East Agents</dd>
+                            </dl>
+                          </div>
+                        </div>     
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  -->
+
+<!--  -->
+
+<div class="row m-0 text-white bg-dark justify-content-center">
+  <!-- Logo Section -->
+  <div class="col-sm-12 col-md-11 col-lg-11 mt-4 mb-5">
+    <div class="row">
+        <div class="col-sm-6 col-md-6 col-lg-3 ">
+        <div class="last-logo-grid"> 
+        <img src="images/logo3.png "class=""width="40%"height="auto">
+        </div>                                      
+          <p class="">Lorem ipsum dolor amet consectetur adi piscing elit sed eiusm tempor in cididunt ut labore dolore magna aliqua enim ad minim venitam.</p>
+          <p>Quis nostrud exercita laboris nisi ut aliquip commodo.</p>
+        </div>
+        <!-- Services Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold ms-5">Services</p>
+            <ul class="list-unstyled ms-5">
+                <li class=""><a href="#" class="text-decoration-none sky-colour"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#"class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> About</a></li>                                                     
+                <li><a href="#"class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Team</a></li>  
+                <li><a href="#"class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Properties</a></li>                                                         
+                <li><a href="#"class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Blog</a></li> 
+                <li><a href="#"class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Contact</a></li>                                                       
+            </ul>
+        </div>
+        <!-- Top News Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold">Top News</p>
+              <div class="row">
+                <div class="col-sm-4 col-md-4 col-lg-3 mt-1">
+                  <img src="images/20.jpg"class="img-fluid">
+                </div>
+                <div class="col-sm-8 col-md-8 col-lg-9">
+                  <dl>
+                    <dt class="">The Added Value<br> Social Worker</dt>
+                    <dd class="">Aug 25, 2024</dd>
+                  </dl>
+                </div>
+                <div class="col-sm-4 col-md-4 col-lg-3 mt-1">
+                  <img src="images/21.jpg"class="img-fluid">
+                </div>
+                <div class="col-sm-8 col-md-8 col-lg-9">
+                  <dl>
+                    <dt class="">The Added Value<br> Social Worker</dt>
+                    <dd class="">Aug 25, 2024</dd>
+                  </dl>
+                </div>
+              </div>
+        </div>
+        <!-- Contact Now Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold">Contact Now</p>
+            <p><i class="fas fa-map-marker-alt me-1"></i> 29 Faridabad Haryana India</p>
+            <p><i class="fas fa-phone-alt me-1"></i> +91 7252907673</p>
+            <p><i class="fas fa-envelope me-1"></i> info@example.com</p>
+        </div>
+    </div>
+  </div>
+</div>
+<!--  -->
+
+</body>
+</html>

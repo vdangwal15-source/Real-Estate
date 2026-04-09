@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About TerraTrust</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link href="imagehover/css/imagehover.min.css" rel="stylesheet" media="all">
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+  <link rel="stylesheet"type="text/css"href="fontawesome/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>   
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">   
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+</head>
+<body>
+
+<!-- header-area -->
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+
+<div class="row mt-3  m-0">
+  <div class="col-sm-12 col-md-12 col-lg-12 animate fadeInRight p-0">
+        <img src="images/34.jpeg"class="img-fluid">
+  </div>
+  <div class=" row header2 bg-wall2 animate fadeInRight m-0">     
+      <div class="col-sm-6 col-md-6 col-lg-5 ms-4">
+        <img src="images/logo3.png "class=""width="25%"height="auto">     
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-6 mt-4 ms-5">
+        <div class="topnav" id="myTopnav">
+            <a href="Home.html" class="text-decoration-none">Home</a>
+            <a href="About-us.html"class="text-decoration-none">About</a>
+            <a href="#.html"class="text-decoration-none dropdown dropdown-toggle"data-bs-toggle="dropdown">Team</a>
+                <ul class="dropdown-menu text-dark">
+                    <li><a class="dropdown-item text-dark" href="Our-team.html">Our Team</a></li>
+                    <li><a class="dropdown-item text-dark" href="Team-details.html">Team Details</a></li>
+                </ul>
+            <a href="#Portfolio"class="text-decoration-none">Properties</a>
+            <a href="#Pages"class="text-decoration-none dropdown dropdown-toggle"data-bs-toggle="dropdown">Blog</a>
+                <ul class="dropdown-menu text-dark">
+                    <li><a class="dropdown-item text-dark" href="#">Link 1</a></li>
+                    <li><a class="dropdown-item text-dark" href="#">Link 2</a></li>
+                    <li><a class="dropdown-item text-dark" href="#">Link 3</a></li>
+                </ul>                    
+            <a href="#Contact"class="text-decoration-none">Contact</a>
+            <a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+            <i class="fa-solid fa-magnifying-glass text-white mt-3 ms-4"></i>
+            <i class="fa fa-shopping-bag text-white mt-3"></i>
+            <i class="fa-solid fa-user text-white mt-3"></i>
+        </div>
+      </div>     
+    <div class="row page-info">
+      <div class="col-sm-6 col-md-6 col-lg-6">
+           <a href="About-us.html" class="text-decoration-none fw-bold text-white fs-5 ms-4">About Us</a>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-6 text-end">
+           <a href="home.html" class="text-decoration-none fw-bold sky-colour fs-5">Home</a>
+           <a href="About-us.html" class="text-decoration-none fw-bold text-white text-right fs-5 me-3"> &gt;&gt; About Us</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  const navEl = document.querySelector('.navbar');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY >= 56) {
+      navEl.classList.add('navbar-scrolled');
+    } else if (window.scrollY < 56) {
+      navEl.classList.remove('navbar-scrolled')
+    }
+  });
+</script>
+
+<!-- close-header-area -->
+
+
+<!-- PROPERTY-SERVICES-area -->
+
+<div class="row m-0 mt-5 justify-content-center">
+    <div class=" col-sm-11 col-md-11 col-lg-11">
+      <dl class=" header-animation">
+        <dd class="sky-colour fs-4">WE OFFER THE BEST REAL ESTATE</dd>
+        <dt class="text-secondary fs-2">PROPERTY SERVICES</dt>
+      </dl>
+      <div class="row mt-4 text-secondary">
+        <!-- Service Block -->
+        <div class="service-block col-lg-4 col-md-6 col-sm-12">
+          <div class="inner-box">
+            <div class="icon-box">
+              <span class="icon flaticon-buildings"><i class="fa-solid fa-house Z-y"></i>
+                <div class="background"></div>
+              </span>
+            </div>
+            <dl>
+              <dd class="fs-4"><a class="text-decoration-none text-dark"href="#">Houses</a></dd>
+              <dd class="">Nonec pede justo fringilla vel aliquet nec vulputate eget arcu in enim justo rhoncus ut imperdiet venenatis vitae justo.</dd>
+            </dl>
+            <div class="link-box"><a href="#.html">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Service Block -->
+        <div class="service-block col-lg-4 col-md-6 col-sm-12">
+          <div class="inner-box">
+            <div class="icon-box">
+              <span class="icon"><i class="fa-solid fa-building Z-y"></i>
+                <div class="background"></div>
+              </span>
+            </div>
+            <dl>
+              <dd class="fs-4"><a class="text-decoration-none text-dark"href="#">APARTMENTS</a></dd>
+              <dd class="">Nonec pede justo fringilla vel aliquet nec vulputate eget arcu in enim justo rhoncus ut imperdiet venenatis vitae justo.</dd>
+            </dl>
+            <div class="link-box"><a href="#.html">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Service Block -->
+        <div class="service-block col-lg-4 col-md-6 col-sm-12">
+          <div class="inner-box">
+            <div class="icon-box">
+              <span class="icon"><i class="fa-solid fa-city Z-y"></i>
+                <div class="background"></div>
+              </span>
+            </div>
+            <dl>
+              <dd class="fs-4"><a class="text-decoration-none text-dark"href="#">COMMERCIAL</a></dd>
+              <dd class="">Nonec pede justo fringilla vel aliquet nec vulputate eget arcu in enim justo rhoncus ut imperdiet venenatis vitae justo.</dd>
+            </dl>
+            <div class="link-box"><a href="#.html">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Service Block -->
+        <div class="service-block col-lg-4 col-md-6 col-sm-12">
+          <div class="inner-box">
+            <div class="icon-box">
+              <span class="icon"><i class="fa-solid fa-archway Z-y"></i>
+                <div class="background"></div>
+              </span>
+            </div>
+            <dl>
+              <dd class="fs-4"><a class="text-decoration-none text-dark"href="#">RENTING & SELLING</a></dd>
+              <dd class="">Nonec pede justo fringilla vel aliquet nec vulputate eget arcu in enim justo rhoncus ut imperdiet venenatis vitae justo.</dd>
+            </dl>
+            <div class="link-box"><a href="#.html">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Service Block -->
+        <div class="service-block col-lg-4 col-md-6 col-sm-12">
+          <div class="inner-box">
+            <div class="icon-box">
+              <span class="icon"><i class="fa-solid fa-hammer Z-y"></i>
+                <div class="background"></div>
+              </span>
+            </div>
+            <dl>
+              <dd class="fs-4"><a class="text-decoration-none text-dark"href="#">MANAGEMENT</a></dd>
+              <dd class="">Nonec pede justo fringilla vel aliquet nec vulputate eget arcu in enim justo rhoncus ut imperdiet venenatis vitae justo.</dd>
+            </dl>
+            <div class="link-box"><a href="#.html">Read More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Service Block -->
+        <div class="service-block col-lg-4 col-md-6 col-sm-12">
+          <div class="inner-box">
+            <div class="icon-box">
+              <span class="icon"><i class="fa-solid fa-folder-open Z-y"></i>
+                <div class="background"></div>
+              </span>
+            </div>
+            <dl>
+              <dd class="fs-4"><a class="text-decoration-none text-dark"href="#">PROPERTY LISTING</a></dd>
+              <dd class="">Nonec pede justo fringilla vel aliquet nec vulputate eget arcu in enim justo rhoncus ut imperdiet venenatis vitae justo.</dd>
+            </dl>
+            <div class="link-box"><a href="#.html">Read More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<!-- close-PROPERTY-SERVICES-area -->
+
+
+<!-- RECENT-PROPERTIES-area -->
+
+<div class="row justify-content-center mt-5 img-video-grid m-0">
+    <div class="col-sm-11 col-md-11 col-lg-11">
+      <div class="row">
+        <div class="col-sm-12 col-md-12 col-lg-5">
+            <dl class=" header-animation">
+                <dd class="sky-colour fs-3">Find Your House In Your City</dd>
+                <dt class="text-secondary fs-1">RECENT PROPERTIES</dt>
+                <dd class="text-secondary mt-4">Over 39,000 people work for us in more than 70 countries all over the This breadth of global coverage, combined with specialist services</dd>
+            </dl>
+            <div class="row mt-4 p-3 border-A content-up"id="content-up">
+                <div class="col-sm-3 col-md-2 col-lg-2">
+                    <img src="images/mansion.png"class="img-fluid mt-3"width="100%"height="auto">
+                </div>
+                <div class="col-sm-9 col-md-10 col-lg-10">
+                  <dl>
+                    <dt class="fs-3 text-secondary">The Perfect Residency</dt>
+                    <dd class="text-secondary">Lorem ipsum dolor sit amet, tempor incididunt labore</dd>
+                  </dl>
+                </div>
+            </div>
+            <div class="row mt-4 p-3 border-A content-up"id="content-up">
+                <div class="col-sm-3 col-md-2 col-lg-2">
+                    <img src="images/modern-house.png"class="img-fluid mt-3"width="100%"height="auto">
+                </div>
+                <div class="col-sm-9 col-md-10 col-lg-10">
+                  <dl>
+                    <dt class="fs-3 text-secondary">Global Architect Experts</dt>
+                    <dd class="text-secondary">Lorem ipsum dolor sit amet, tempor incididunt labore</dd>
+                  </dl>
+                </div>
+            </div>
+        </div>
+        <div class=" col-sm-12 col-md-12 col-lg-7 md-pt-20">
+          <div class="image-container">
+            <div class="image-box A content-right"id="content-right">
+              <img src="images/2.png" class="img-fluid">
+            </div>
+            <div class="image-box B">
+              <img src="images/3.png" class="img-fluid content-left"id="content-left">
+            </div>
+            <div class="image-box C">
+              <img src="images/4.png" class="img-fluid content-up"id="content-up"> 
+            </div>
+            <div class="video-btn-wrapper play-button">
+                <a href="#" target="_blank" title="video Player" class="open-video-popup text-decoration-none">
+                  <i class="fa-solid fa-play sky-colour"></i>
+                </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<!-- close-RECENT-PROPERTIES-area -->
+
+<!--  -->
+
+<div class="row justify-content-center m-0 mt-3">
+  <div class="col-sm-11 col-md-11 col-lg-11">
+    <div class="row">
+      <div class="col-sm-5 col-md-5 col-lg-7">
+        <dl class=" header-animation">
+          <dd class="sky-colour fs-5">THE BEST PLACE TO FIND THE HOUSE YOU WANT</dd>
+          <dt class="text-secondary fs-2">WELL TO OURLAND REAL ESTATE</dt>
+        </dl>
+        <div class="text text-secondary mt-4">
+          <p><strong>OURLAND REAL ESTATE</strong> is the best place for elit, sed do eiusmod tempor dolor sit <br>amet, conse ctetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et <br>lorna aliquatd minimam, quis nostrud exercitation oris nisi ut aliquip ex ea.</p>
+        </div>
+        <div class="row mt-4">
+          <div class="col-sm-6 col-md-6 col-lg-6">
+            <div class="card border-0 shadow-sm mt-4">
+              <div class="row justify-content-center">
+                <div class="col-sm-5 col-md-5 col-lg-3">
+                  <img src="images/35.png"width="100% "height="auto">
+                </div>
+                <div class="col-sm-7 col-md-7 col-lg-8">
+                  <dl>
+                    <dt class="">BUY PROPERTY</dt>
+                    <dd class="">We have the best properties Sale,Buy, and Rent Dealers.</dd>
+                  </dl>
+                </div>
+              </div>
+            </div>
+            <div class="card border-0 shadow-sm  mt-4">
+              <div class="row justify-content-center">
+                <div class="col-sm-5 col-md-5 col-lg-3">
+                  <img src="images/37.png"width="100% "height="auto">
+                </div>
+                <div class="col-sm-7 col-md-7 col-lg-8">
+                  <dl>
+                    <dt class="">REAL ESTATE KIT</dt>
+                    <dd class="">We have the best properties Sale,Buy, and Rent Dealers.</dd>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-6 col-lg-6">
+            <div class="card border-0 shadow-sm mt-4">
+              <div class="row justify-content-center">
+                <div class="col-sm-5 col-md-5 col-lg-3">
+                  <img src="images/35.png"width="100% "height="auto">
+                </div>
+                <div class="col-sm-7 col-md-7 col-lg-8">
+                  <dl>
+                    <dt class="">RENT PROPERTY</dt>
+                    <dd class="">We have the best properties Sale,Buy, and Rent Dealers.</dd>
+                  </dl>
+                </div>
+              </div>
+            </div>
+            <div class="card border-0 shadow-sm  mt-4">
+              <div class="row justify-content-center">
+                <div class="col-sm-5 col-md-5 col-lg-3">
+                  <img src="images/37.png"width="100% "height="auto">
+                </div>
+                <div class="col-sm-7 col-md-7 col-lg-8">
+                  <dl>
+                    <dt class="">SALE PROPERTY</dt>
+                    <dd class="">We have the best properties Sale,Buy, and Rent Dealers.</dd>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>    
+      </div>
+      <div class="col-sm-7 col-md-7 col-lg-5 ourland-img-grid">
+        <div class=" ourland">
+          <img src="images/35.jpeg"class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--  -->
+
+
+<div class="row justify-content-center m-0 mt-5 Work-Process-grid">
+  <div class="col-sm-11 col-md-11 col-lg-11">
+    <dl class=" header-animation">
+      <dd class="sky-colour fs-4">Find Your House In Your City</dd>
+      <dt class="text-secondary fs-2">Work Process</dt>
+    </dl>
+    <div class="row mt-4">
+      <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+          <div class="flip-card">
+            <div class="flip-front">
+              <img src="images/realtor.png"width="60%"height="auto">
+            </div>
+            <div class="flip-back">
+              <img src="images/realtor-2.png"width="60%"height="auto">
+            </div>
+          </div>
+          <dl class="mt-3">
+              <dt class="fs-4">Meet Our Agent</dt>
+              <dd >You Meet our agent and decuse your property Demand</dd>
+          </dl>
+      </div>
+      <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+          <div class="flip-card">
+            <div class="flip-front">
+              <img src="images/destination.png"width="60%"height="auto">
+            </div>
+            <div class="flip-back">
+              <img src="images/destination-2.png"width="60%"height="auto">
+            </div>
+          </div>
+          <dl class="mt-3">
+              <dt class="fs-4">Choose Location</dt>
+              <dd >You Meet our agent and decuse your property Demand</dd>
+          </dl>
+      </div>
+      <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+          <div class="flip-card">
+            <div class="flip-front">
+              <img src="images/town.png"width="60%"height="auto">
+            </div>
+            <div class="flip-back">
+              <img src="images/town-2.png"width="60%"height="auto">
+            </div>
+          </div>
+          <dl class="mt-3">
+              <dt class="fs-4">Select Property</dt>
+              <dd >You Meet our agent and decuse your property Demand</dd>
+          </dl>
+      </div>
+      <div class="col-sm-3 col-md-3 col-lg-3 text-center">
+          <div class="flip-card">
+            <div class="flip-front">
+              <img src="images/verify-home.png"width="60%"height="auto">
+            </div>
+            <div class="flip-back">
+              <img src="images/verify-home-2.png"width="60%"height="auto">
+            </div>
+          </div>
+          <dl class="mt-3">
+              <dt class="fs-4">Confirmation</dt>
+              <dd >You Meet our agent and decuse your property Demand</dd>
+          </dl>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row m-0 mt-5 Finger-grid justify-content-center position-relative">
+  <img src="images/phone-background.jpeg"height="600px"width="auto"class="p-0">
+  <div class="col-sm-11 col-md-11 col-lg-11">
+    <div class="row Finger-Tip position-absolute m-0">
+      <div class="col-sm-7 col-md-7 col-lg-8 me-5"style="width: 60%;">
+        <dl class=" header-animation">
+           <dt class="sky-colour fs-1">Property Find On Your <br> Finger Tip</dt>
+           <dd class="text-secondary mt-5">consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.<br> Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea<br> commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore <br>eu fugiat nulla pariatur.</dd>
+        </dl>
+        <ul class="list-inline mt-5">
+          <li class="list-inline-item">
+            <img src="images/app-store.jpeg"class="img-fluid">
+          </li>
+          <li class="list-inline-item ms-4">
+            <img src="images/google-play.jpeg"class="img-fluid">
+          </li>
+        </ul>
+      </div>
+      <div class="col-sm-5 col-md-5 col-lg-4 ms-5"style="width: 30%;">
+        <img src="images/phone.jpeg"class="img-fluid">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--  -->
+
+<!--  -->
+
+<div class="row m-0 mt-5 justify-content-center"id="mixedSlider2">
+  <div class="col-sm-11 col-md-11 col-lg-11">
+     <ul class="list-inline mt-5  MS-content">
+        <li class="list-inline-item item">
+          <img src="images/10.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/9.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/8.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/7.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-5 item">
+          <img src="images/6.png"class="img-fluid">
+        </li>
+        <li class="list-inline-item mx-3 item">
+          <img src="images/5.png"class="img-fluid">
+        </li>
+     </ul>
+     <div class="MS-controls">
+        <button class="MS-left"><i class="fa fa-angle-left" aria-hidden="true"></i></button>
+        <button class="MS-right"><i class="fa fa-angle-right" aria-hidden="true"></i></button>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script> 
+<script src="js/multislider.js"></script>
+<script>
+$('#basicSlider').multislider({
+            continuous: true,
+            duration: 2000
+        });
+        $('#mixedSlider2').multislider({
+            duration: 750,
+            interval: 3000
+        });
+</script>
+
+<!--  -->
+
+
+<!--  -->
+
+<div class="row m-0 text-white bg-dark justify-content-center">
+  <!-- Logo Section -->
+  <div class="col-sm-12 col-md-11 col-lg-11 mt-4 mb-5">
+    <div class="row">
+        <div class="col-sm-6 col-md-6 col-lg-3 ">
+        <div class="last-logo-grid"> 
+        <img src="images/logo3.png " class="" width="40%" height="auto">
+        </div>                                      
+          <p class="">Lorem ipsum dolor amet consectetur adi piscing elit sed eiusm tempor in cididunt ut labore dolore magna aliqua enim ad minim venitam.</p>
+          <p>Quis nostrud exercita laboris nisi ut aliquip commodo.</p>
+        </div>
+        <!-- Services Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold ms-5">Services</p>
+            <ul class="list-unstyled ms-5">
+                <li class=""><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right"></i> Home</a></li>
+                <li><a href="#" class="text-decoration-none sky-colour"><i class="fas fa-chevron-right sky-colour"></i> About</a></li>                                                     
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Team</a></li>  
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Properties</a></li>                                                         
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Blog</a></li> 
+                <li><a href="#" class="text-decoration-none text-white"><i class="fas fa-chevron-right text-white"></i> Contact</a></li>                                                       
+            </ul>
+        </div>
+        <!-- Top News Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold">Top News</p>
+              <div class="row">
+                <div class="col-sm-4 col-md-4 col-lg-3 mt-1">
+                  <img src="images/20.jpg" class="img-fluid">
+                </div>
+                <div class="col-sm-8 col-md-8 col-lg-9">
+                  <dl>
+                    <dt class="">The Added Value<br> Social Worker</dt>
+                    <dd class="">Aug 25, 2024</dd>
+                  </dl>
+                </div>
+                <div class="col-sm-4 col-md-4 col-lg-3 mt-1">
+                  <img src="images/21.jpg" class="img-fluid">
+                </div>
+                <div class="col-sm-8 col-md-8 col-lg-9">
+                  <dl>
+                    <dt class="">The Added Value<br> Social Worker</dt>
+                    <dd class="">Aug 25, 2024</dd>
+                  </dl>
+                </div>
+              </div>
+        </div>
+        <!-- Contact Now Section -->
+        <div class="col-sm-6 col-md-6 col-lg-3 mt-3">
+            <p class="fs-4 fw-bold">Contact Now</p>
+            <p><i class="fas fa-map-marker-alt me-1"></i> 29 Faridabad Haryana India</p>
+            <p><i class="fas fa-phone-alt me-1"></i> +91 7252907673</p>
+            <p><i class="fas fa-envelope me-1"></i> info@example.com</p>
+        </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  $(window).scroll(function() {
+    var scrollTop = $(window).scrollTop();
+    var windowHeight = $(window).height();  
+    $('#content-up, #content-left, #content-right').each(function() {
+      var contentTop = $(this).offset().top;
+      if (scrollTop + windowHeight > contentTop + 100) {
+        $(this).addClass('show');
+      } else if (scrollTop < contentTop - windowHeight / 2) {
+        $(this).removeClass('show');
+      }
+    });
+  });
+</script>
+
+
+</body>
+</html>
